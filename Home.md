@@ -1,4 +1,4 @@
-# Welcome to the soot-skeleton wiki!
+# Guide And Documentation
 
 ### The developer guide for soot-skeleton can be found [here](https://markgaox.github.io/soot-skeleton-resources/). 
 
